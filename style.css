@@ -1,0 +1,109 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5fff7;
+}
+
+/* Navbar */
+.custom-nav {
+  background: #198754;
+  padding: 15px 0;
+}
+
+/* Hero */
+.hero {
+  padding: 60px 0;
+}
+
+.hero h1 {
+  font-size: 45px;
+  color: #198754;
+}
+
+.hero p {
+  margin: 20px 0;
+  font-size: 18px;
+}
+
+.hero-btn {
+  background: #198754;
+  color: white;
+  border: none;
+}
+
+.hero-btn:hover {
+  background: #146c43;
+  color: white;
+}
+
+.hero-img {
+  width: 450px;
+  height: 350px;
+  object-fit: cover;
+}
+
+/* Membership */
+.member-section {
+  display: none;
+  background: #d1e7dd;
+  padding: 15px;
+  border-radius: 10px;
+  width: 300px;
+}
+
+/* Features */
+.feature-list {
+  list-style: none;
+  padding: 0;
+  text-align: center;
+}
+
+.feature-list li {
+  background: white;
+  margin: 15px auto;
+  padding: 15px;
+  width: 250px;
+  border-radius: 10px;
+  border: 1px solid #198754;
+  transition: 0.3s;
+}
+
+.feature-list li:hover {
+  background: #198754;
+  color: white;
+}
+
+/* Products */
+.product-card {
+  background: white;
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.product-card img {
+  height: 250px;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Contact */
+.contact-box {
+  background: white;
+  padding: 30px;
+  max-width: 500px;
+  margin: auto;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.submit-btn {
+  background: #198754;
+  color: white;
+}
+
+.submit-btn:hover {
+  background: #146c43;
+  color: white;
+}
